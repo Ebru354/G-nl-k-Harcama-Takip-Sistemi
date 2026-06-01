@@ -1,0 +1,141 @@
+/* 1. ARKA PLAN VE GENEL RENK AYARI */
+body {
+    background: linear-gradient(to right, #0f172a, #020617);
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #f1f5f9; /* Tüm varsayılan yazıları açık gri/beyaz yapar */
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 2. DÜZELTİLEN CONTAINER (Harcama Panelinin Kutusu) */
+.container {
+    width: 500px;
+    margin: 40px auto;
+    /* Koyu temaya uygun, çok şık yarı şeffaf bir kutu yapıyoruz */
+    background: rgba(30, 41, 59, 0.7); 
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.1); /* Hafif parlayan kenarlık */
+}
+
+/* 3. BAŞLIK VE METİNLER */
+h1 {
+    text-align: center;
+    color: #ffffff; /* Başlığı tam beyaz yapar */
+    margin-bottom: 20px;
+}
+
+/* Toplam harcama yazısı için (eğer HTML'de p veya div içindeyse) */
+.container p, .container div {
+    color: #38bdf8; /* Toplam harcamayı dikkat çekici açık mavi yapar */
+    font-weight: bold;
+}
+
+/* 4. GİRDİ ALANLARI (INPUT) */
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #334155;
+    background-color: #1e293b; /* Input içlerini de koyu yapıyoruz */
+    color: white; /* Yazılan yazılar beyaz olsun */
+    box-sizing: border-box;
+}
+
+/* 5. BUTONLAR */
+button {
+    width: 100%;
+    padding: 10px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+/* 6. TABLO AYARLARI */
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+th {
+    color: #38bdf8; /* Tablo başlıklarını (Ad, Tutar vb.) mavi yapar */
+    border-bottom: 2px solid #334155;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #334155;
+    text-align: center;
+    color: #e2e8f0; /* Tablo içindeki verileri açık renk yapar */
+}
+
+/* Düzenle linki için */
+table a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+table a:hover {
+    text-decoration: underline;
+}
+
+.delete {
+    color: #ef4444; /* Sil butonunu tatlı bir kırmızı yapar */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* 7. GİRİŞ EKRANI (LOGIN) AYARLARI */
+.login-container {
+    width: 350px;
+    background: #1e293b; /* Login kutusunu da koyu temaya uydurduk */
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.login-container h2 {
+    margin-bottom: 20px;
+    color: white;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #334155;
+    background: #0f172a;
+    color: white;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.login-container button {
+    width: 100%;
+    padding: 12px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.login-container button:hover {
+    background: #1d4ed8;
+}
